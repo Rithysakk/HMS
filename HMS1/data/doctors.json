@@ -1,0 +1,32 @@
+[
+  {
+    "id": "DOC101",
+    "name": "Dr. Sopheap Meas",
+    "specialty": "General Surgery"
+  },
+  {
+    "id": "DOC102",
+    "name": "Dr. Sarah Johnson",
+    "specialty": "Cardiology"
+  },
+  {
+    "id": "DOC103",
+    "name": "Dr. Dara Pich",
+    "specialty": "Endocrinology"
+  },
+  {
+    "id": "DOC104",
+    "name": "Dr. Emily Chen",
+    "specialty": "Pediatrics"
+  },
+  {
+    "id": "DOC105",
+    "name": "Dr. Michael Wong",
+    "specialty": "Internal Medicine"
+  },
+  {
+    "id": "DOC106",
+    "name": "Dr. Bopha Seng",
+    "specialty": "Obstetrics & Gynecology"
+  }
+]

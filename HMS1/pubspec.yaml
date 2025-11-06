@@ -1,0 +1,13 @@
+name: hospital_management_system
+description: A hospital management system with multiple subsystems.
+version: 1.0.0
+
+environment:
+  sdk: '>=2.19.0 <3.0.0'
+
+dependencies:
+  uuid: ^3.0.7
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^2.1.0

@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1c11d8e3-de9e-4439-a235-0fb76b288704",
+        "name": "sam",
+        "age": 34,
+        "gender": "M",
+        "contact": "012345678",
+        "currentRoom": "101",
+        "isAdmitted": true,
+        "medicalRecords": [
+            {
+                "id": "f64a8810-c8c6-451c-be1e-3b1ead6f32ed",
+                "patientId": "1c11d8e3-de9e-4439-a235-0fb76b288704",
+                "doctorId": "DOC101",
+                "doctorName": "Dr. Sopheap Meas",
+                "date": "2025-11-07T00:31:43.473926",
+                "diagnosis": "Fever",
+                "treatment": "Need descussion",
+                "prescription": null,
+                "notes": []
+            }
+        ]
+    },
+    {
+        "id": "ffe8745c-ba75-43fb-99ad-db60542f187b",
+        "name": "testing",
+        "age": 12,
+        "gender": "m",
+        "contact": "034234234",
+        "currentRoom": "111",
+        "isAdmitted": true,
+        "medicalRecords": [
+            {
+                "id": "2e824b70-17c6-4d4e-8340-0003be00fbf0",
+                "patientId": "ffe8745c-ba75-43fb-99ad-db60542f187b",
+                "doctorId": "DOC101",
+                "doctorName": "Dr. Sopheap Meas",
+                "date": "2025-11-07T00:39:09.426430",
+                "diagnosis": "testing",
+                "treatment": "testing",
+                "prescription": null,
+                "notes": [
+                    "test",
+                    "test",
+                    "test"
+                ]
+            }
+        ]
+    }
+]
